@@ -9,7 +9,7 @@ screen = pygame.display.set_mode((800, 600))
 clock = pygame.time.Clock()
 
 world_layers = [
-    GroundLayer("ground1.png", 0),
+    GroundLayer("ground1.png", 1),
     GroundLayer("ground2.png", 3),
     GroundLayer("ground3.png", 5),
 ]
